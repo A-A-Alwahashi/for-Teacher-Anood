@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="obsidian">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="منصة AegisVault للأمن السيبراني: استخبارات التهديدات، رصد التسريبات في الشبكة المظلمة، تحليل الثغرات، والاستجابة للحوادث."
+    />
+    <meta name="robots" content="index, follow" />
+    <title>
+      AegisVault | استخبارات الأمن السيبراني ورصد التسريبات على الشبكة المظلمة
+    </title>
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">الانتقال إلى المحتوى الرئيسي</a>
+
+    <!-- شريط الحالة العلوية الثابت -->
+    <div class="telemetry-bar" role="region" aria-label="حالة منظومة الرصد">
+      <div class="container telemetry-inner">
+        <span class="status-badge" data-status="operational"
+          >منظومة OSINT وDark Web نشطة</span
+        >
+        <span class="telemetry-item"
+          >التغطية:
+          <abbr
+            title="Tor Hidden Services, I2P, Paste Dumps, Telegram Threat Channels"
+            >الشبكات المخفية والمستودعات</abbr
+          ></span
+        >
+        <span class="telemetry-item"
+          >البريد المباشر:
+          <a href="mailto:soc@aegisvault-sec.example"
+            >soc@aegisvault-sec.example</a
+          ></span
+        >
+      </div>
+    </div>
+
+    <!-- الترويسة والتنقل بين الصفحات -->
+    <header class="site-header" data-component="header">
+      <div class="container header-inner">
+        <a
+          class="brand"
+          href="#overview"
+          data-nav="overview"
+          aria-label="AegisVault الصفحة الرئيسية"
+        >
+          <span class="brand-mark" aria-hidden="true">AV</span>
+          <span class="brand-text">
+            <strong>AegisVault</strong>
+            <small>Cyber Threat Intelligence</small>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          data-nav-toggle
+        >
+          <span class="sr-only">تبديل القائمة</span>
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+
+        <nav id="primary-nav" class="primary-nav" aria-label="التنقل الرئيسي">
+          <ul class="nav-list">
+            <li>
+              <a href="#overview" data-nav="overview" aria-current="page"
+                >الرئيسية</a
+              >
+            </li>
+            <li>
+              <a href="#darkweb-intel" data-nav="darkweb-intel"
+                >رصد الشبكة المظلمة</a
+              >
+            </li>
+            <li>
+              <a href="#services" data-nav="services">الخدمات الدفاعية</a>
+            </li>
+            <li>
+              <a href="#methodology" data-nav="methodology">منهجية الكشف</a>
+            </li>
+            <li>
+              <a href="#threat-matrix" data-nav="threat-matrix"
+                >مصفوفة التهديدات</a
+              >
+            </li>
+            <li>
+              <a href="#case-studies" data-nav="case-studies">دراسات حالة</a>
+            </li>
+            <li>
+              <a href="#compliance" data-nav="compliance">الامتثال والحوكمة</a>
+            </li>
+            <li><a href="#faq" data-nav="faq">الأسئلة الشائعة</a></li>
+            <li>
+              <a href="#contact" data-nav="contact" class="nav-cta"
+                >تواصل مباشر</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="site-main">
+      <!-- ==================== صفحة 1: الرئيسية والنظرة العامة ==================== -->
+      <section
+        id="overview"
+        class="page-view is-active"
+        data-page="overview"
+        aria-labelledby="hero-title"
+      >
+        <div class="hero">
+          <div class="container hero-grid">
+            <div class="hero-copy">
+              <p class="eyebrow">
+                Defensive Security &amp; Adversary Intelligence
+              </p>
+              <h1 id="hero-title">
+                نكشف اختراق موقعك وتسريب بياناتك قبل تحوّلها إلى ابتزاز علني
+              </h1>
+              <p class="lead">
+                نجمع بين استخبارات المصادر المفتوحة (<abbr
+                  title="Open-Source Intelligence"
+                  >OSINT</abbr
+                >)، ومراقبة خدمات
+                <abbr title="The Onion Router">Tor</abbr> المخفية، وتحليل عينات
+                <abbr title="Infostealer Logs"
+                  >سجلات البرمجيات السارقة للمعلومات</abbr
+                >
+                لتحديد ما إذا كانت نطاقاتك أو مفاتيحك أو قواعد بياناتك قد ظهرت
+                في منتديات التهديد أو قنوات
+                <abbr title="Ransomware-as-a-Service">الفدية كخدمة</abbr>.
+              </p>
+              <div class="hero-actions">
+                <a
+                  class="btn btn-primary"
+                  href="#darkweb-intel"
+                  data-nav="darkweb-intel"
+                  >استكشاف آلية كشف التسريبات</a
+                >
+                <a class="btn btn-secondary" href="#contact" data-nav="contact"
+                  >طلب مراجعة عبر البريد</a
+                >
+              </div>
+              <dl class="hero-kpis">
+                <div>
+                  <dt>مراقبة مستمرة</dt>
+                  <dd>24/7/365</dd>
+                </div>
+                <div>
+                  <dt>أطر الإسناد</dt>
+                  <dd>MITRE ATT&amp;CK &amp; STIX/TAXII</dd>
+                </div>
+                <div>
+                  <dt>نموذج التشغيل</dt>
+                  <dd>عرض تعريفي ثابت (Zero-Form)</dd>
+                </div>
+              </dl>
+            </div>
+
+            <aside class="hero-panel" aria-label="ملخص مؤشرات التعرض">
+              <div class="panel-header">
+                <span class="panel-tag">Exposure Briefing</span>
+                <span class="panel-code">TLP:CLEAR</span>
+              </div>
+              <h2 class="panel-title">محاور الفحص الاستباقي</h2>
+              <ul class="checklist">
+                <li>
+                  <strong>Credential Stuffing &amp; Combo Lists:</strong> مطابقة
+                  تجزئة كلمات المرور (<abbr title="Argon2 / bcrypt / SHA-256"
+                    >Hashes</abbr
+                  >) دون كشف البيانات الحساسة.
+                </li>
+                <li>
+                  <strong>Stealer-Log Forensics:</strong> تتبع جلسات
+                  <abbr title="Session Cookies &amp; Bearer Tokens"
+                    >الكوكيز والرموز المميزة</abbr
+                  >
+                  المسروقة من أجهزة الموظفين.
+                </li>
+                <li>
+                  <strong>Ransomware Leak Sites:</strong> رصد الإعلانات الأولية
+                  لـ
+                  <abbr title="Initial Access Brokers">وسطاء الوصول الأولي</abbr
+                  >.
+                </li>
+                <li>
+                  <strong>Code &amp; Bucket Exposure:</strong> كشف مفاتيح
+                  <abbr title="Cloud IAM &amp; API Secrets">السحابة</abbr>
+                  والنسخ الاحتياطية المكشوفة.
+                </li>
+              </ul>
+              <div class="panel-footer">
+                <span>للاستفسارات السرية:</span>
+                <a
+                  href="mailto:soc@aegisvault-sec.example?subject=Exposure%20Inquiry"
+                  >soc@aegisvault-sec.example</a
+                >
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <div class="container section-block">
+          <div class="section-head">
+            <span class="section-kicker">Core Pillars</span>
+            <h2>لماذا تهمك الرؤية الخارجية قبل وقوع الكارثة؟</h2>
+            <p>
+              كثيراً ما تبدأ الهجمات قبل أشهر من تفعيل التشفير أو تسريب الملفات
+              للعلن.
+            </p>
+          </div>
+
+          <div class="cards-grid cards-3">
+            <article class="card">
+              <span class="card-index">01</span>
+              <h3>اكتشاف التسريب الصامت</h3>
+              <p>
+                تتبع حزم
+                <abbr title="Combolists &amp; Stealer Dumps"
+                  >البيانات المجمعة</abbr
+                >
+                التي تتداولها مجموعات الجريمة السيبرانية عبر قنوات مغلقة
+                ومستودعات مؤقتة.
+              </p>
+            </article>
+            <article class="card">
+              <span class="card-index">02</span>
+              <h3>فحص السطح الهجومي الخارجي</h3>
+              <p>
+                تحليل
+                <abbr title="External Attack Surface Management"
+                  >إدارة سطح الهجوم الخارجي</abbr
+                >
+                لاكتشاف النطاقات الفرعية المنسية والواجهات غير المحصنة.
+              </p>
+            </article>
+            <article class="card">
+              <span class="card-index">03</span>
+              <h3>إبطال مفعول الوصول</h3>
+              <p>
+                تقديم خطة إغلاق فورية تشمل تدوير المفاتيح، وإبطال الجلسات،
+                وتشديد
+                <abbr title="Multi-Factor Authentication &amp; FIDO2"
+                  >المصادقة متعددة العوامل</abbr
+                >.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== صفحة 2: رصد الشبكة المظلمة ==================== -->
+      <section
+        id="darkweb-intel"
+        class="page-view"
+        data-page="darkweb-intel"
+        aria-labelledby="darkweb-title"
+      >
+        <div class="container section-block">
+          <div class="section-head">
+            <span class="section-kicker">Dark Web &amp; Leak Telemetry</span>
+            <h1 id="darkweb-title">
+              كيف نكتشف هل وقع اختراق أو تسريب لبيانات موقعك على الشبكة المظلمة؟
+            </h1>
+            <p>
+              نعتمد على ارتباط متعدد الطبقات يجمع بين الأدلة الجنائية الرقمية
+              ومصادر الاستخبارات غير المنظمة.
+            </p>
+          </div>
+
+          <div class="cards-grid cards-2">
+            <article class="card feature-card">
+              <h2>1. رصد مواقع الابتزاز والـ Onion Mirrors</h2>
+              <p>
+                تراقب فرق الاستخبارات البنى التحتية المخفية لمجموعات
+                <abbr title="Double &amp; Triple Extortion"
+                  >الابتزاز المزدوج والثلاثي</abbr
+                >، وتوثق لقطات الإثبات (<abbr
+                  title="Proof-of-Exfiltration Trees"
+                  >أشجار الملفات المسربة</abbr
+                >) لتأكيد صحة الادعاءات وتفادي الإنذارات الكاذبة.
+              </p>
+              <ul class="spec-list">
+                <li>
+                  تتبع تغيّر عناوين <code>.onion</code> والـ Mirrors البديلة.
+                </li>
+                <li>
+                  تحليل عينات الفهرسة لمعرفة الأقسام المتأثرة (HR، ERP، قواعد
+                  العملاء).
+                </li>
+                <li>تقدير خطورة التسريب حسب الحساسية التنظيمية والقانونية.</li>
+              </ul>
+            </article>
+
+            <article class="card feature-card">
+              <h2>2. تحليل سجلات البرمجيات السارقة (Infostealers)</h2>
+              <p>
+                عائلات مثل
+                <abbr title="Information Stealing Malware"
+                  >برمجيات سرقة المعلومات</abbr
+                >
+                تستخرج كلمات المرور المحفوظة، وملفات تعريف الجلسة، ومتغيرات
+                البيئة من محطات العمل قبل بيعها في أسواق
+                <abbr title="Stealer Logs Marketplaces">سجلات الاختراق</abbr>.
+              </p>
+              <ul class="spec-list">
+                <li>
+                  فحص مؤشرات إصابة النطاقات المؤسسية وبوابات
+                  <abbr title="Identity Provider / SSO">الهوية الموحدة</abbr>.
+                </li>
+                <li>
+                  كشف تسرب
+                  <abbr title="API Keys, SSH Private Keys, JWTs"
+                    >الرموز والأسرار البرمجية</abbr
+                  >.
+                </li>
+                <li>
+                  تحديد نقاط الدخول المحتملة لتجاوز
+                  <abbr title="MFA Fatigue / Session Hijacking">المصادقة</abbr>.
+                </li>
+              </ul>
+            </article>
+
+            <article class="card feature-card">
+              <h2>3. تتبع وسطاء الوصول الأولي (IABs)</h2>
+              <p>
+                قبل ظهور أي موقع على لوحات التسريب، يعرض مهاجمون وصولاً عبر
+                <abbr title="Remote Desktop Protocol / VPN / Citrix"
+                  >بوابات الوصول عن بُعد</abbr
+                >
+                أو ثغرات لم تُرقع (<abbr title="Zero-Day &amp; N-Day Exploits"
+                  >استغلال الثغرات</abbr
+                >).
+              </p>
+              <ul class="spec-list">
+                <li>مراقبة أنماط الإعلانات التقنية ومؤشرات الصلاحيات.</li>
+                <li>ربط النشاط بحملات المسح النشطة على الإنترنت.</li>
+                <li>توفير توصيات عزل فورية للشبكة والـ DMZ.</li>
+              </ul>
+            </article>
+
+            <article class="card feature-card">
+              <h2>4. التحقق من التسريبات العرضية والـ Paste Dumps</h2>
+              <p>
+                ليست كل التسريبات خبيثة؛ أحياناً تتسرب ملفات إعداد أو قواعد
+                بيانات اختبار عبر مستودعات عامة أو منصات مشاركة النصوص أو أدوات
+                <abbr title="Continuous Integration / Deployment"
+                  >التكامل المستمر</abbr
+                >.
+              </p>
+              <ul class="spec-list">
+                <li>فحص البصمات الرقمية للملفات والمخططات.</li>
+                <li>مراقبة تسرب عناوين البريد والرموز التعريفية.</li>
+                <li>إعداد مسار إزالة وتوثيق قانوني للأدلة.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== صفحة 3: الخدمات الدفاعية ==================== -->
+      <section
+        id="services"
+        class="page-view"
+        data-page="services"
+        aria-labelledby="services-title"
+      >
+        <div class="container section-block">
+          <div class="section-head">
+            <span class="section-kicker">Service Catalog</span>
+            <h1 id="services-title">الخدمات الدفاعية والاستخباراتية</h1>
+            <p>
+              باقات استشارية وهندسية مصممة للفرق التقنية والإدارات التنفيذية.
+            </p>
+          </div>
+
+          <div class="cards-grid cards-3">
+            <article class="card">
+              <span class="badge">Threat Intel</span>
+              <h3>Dark Web Breach &amp; Leak Audit</h3>
+              <p>
+                تدقيق شامل لوجود النطاقات، الحسابات التنفيذية، والملفات المسربة
+                في الأرشيفات والمصادر المخفية مع تقرير إسناد موثق.
+              </p>
+            </article>
+            <article class="card">
+              <span class="badge">Attack Surface</span>
+              <h3>EASM &amp; Exposure Mapping</h3>
+              <p>
+                جرد مستمر للأصول المكشوفة، شهادات
+                <abbr title="Transport Layer Security">TLS</abbr>، المنافذ
+                الحساسة، والخدمات الضعيفة أمام
+                <abbr title="Denial of Service &amp; Exploitation"
+                  >الاستغلال</abbr
+                >.
+              </p>
+            </article>
+            <article class="card">
+              <span class="badge">Red / Purple</span>
+              <h3>Adversary Emulation &amp; Pen-Testing</h3>
+              <p>
+                محاكاة سلوك المهاجمين واختبار الاختراق المنهجي للتحقق من فاعلية
+                <abbr title="Endpoint Detection &amp; Response">EDR</abbr>
+                و<abbr title="Security Information &amp; Event Management"
+                  >SIEM</abbr
+                >.
+              </p>
+            </article>
+            <article class="card">
+              <span class="badge">Forensics</span>
+              <h3>Digital Forensics &amp; IR Readiness</h3>
+              <p>
+                تحليل السجلات، سلاسل الحفظ الرقمية (<abbr
+                  title="Chain of Custody"
+                  >CoC</abbr
+                >)، وتحديد نقطة الاختراق الأولى (<abbr title="Patient Zero"
+                  >نقطة الصفر</abbr
+                >).
+              </p>
+            </article>
+            <article class="card">
+              <span class="badge">AppSec</span>
+              <h3>Secure Architecture &amp; Supply Chain</h3>
+              <p>
+                مراجعة سلاسل الإمداد البرمجية، تبعيات
+                <abbr title="Software Bill of Materials">SBOM</abbr>، وتحصين
+                واجهات
+                <abbr title="Application Programming Interfaces">API</abbr>.
+              </p>
+            </article>
+            <article class="card">
+              <span class="badge">Executive</span>
+              <h3>Board Risk &amp; Tabletop Exercises</h3>
+              <p>
+                تمارين محاكاة الأزمات السيبرانية وتقارير مخاطر بلغة واضحة لمجالس
+                الإدارة واللجان القانونية.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== صفحة 4: منهجية الكشف ==================== -->
+      <section
+        id="methodology"
+        class="page-view"
+        data-page="methodology"
+        aria-labelledby="methodology-title"
+      >
+        <div class="container section-block">
+          <div class="section-head">
+            <span class="section-kicker">Detection Pipeline</span>
+            <h1 id="methodology-title">منهجية الكشف والتحقق من التسريب</h1>
+            <p>خمس مراحل تمنع الالتباس بين الشائعات والاختراقات الحقيقية.</p>
+          </div>
+
+          <ol class="pipeline-list">
+            <li class="pipeline-step">
+              <span class="step-num">المرحلة 01</span>
+              <div>
+                <h2>
+                  تحديد البصمة التنظيمية (Asset &amp; Identity Fingerprinting)
+                </h2>
+                <p>
+                  تجميع النطاقات الجذرية والفرعية، نطاقات
+                  <abbr title="Autonomous System Numbers">ASN</abbr>، أنماط
+                  البريد، والمستودعات المرتبطة بالمؤسسة.
+                </p>
+              </div>
+            </li>
+            <li class="pipeline-step">
+              <span class="step-num">المرحلة 02</span>
+              <div>
+                <h2>الجمع متعدد المصادر (Multi-Source Ingestion)</h2>
+                <p>
+                  مطابقة المؤشرات عبر فهارس التسريبات، تقارير
+                  <abbr title="Indicators of Compromise">IoCs</abbr>، ومراقبة
+                  التغيرات السلوكية في الشبكة.
+                </p>
+              </div>
+            </li>
+            <li class="pipeline-step">
+              <span class="step-num">المرحلة 03</span>
+              <div>
+                <h2>الفرز والتأكد الجنائي (Triage &amp; De-duplication)</h2>
+                <p>
+                  استبعاد التكرارات القديمة، التحقق من حداثة البيانات، وفصل
+                  التسريبات الوهمية أو المعاد تدويرها.
+                </p>
+              </div>
+            </li>
+            <li class="pipeline-step">
+              <span class="step-num">المرحلة 04</span>
+              <div>
+                <h2>تقييم الأثر والإسناد (Impact &amp; ATT&amp;CK Mapping)</h2>
+                <p>
+                  ربط كل دليل بالتكتيكات والأساليب التقنية وتحديد مدى إمكانية
+                  استغلاله الفوري.
+                </p>
+              </div>
+            </li>
+            <li class="pipeline-step">
+              <span class="step-num">المرحلة 05</span>
+              <div>
+                <h2>الاحتواء والتعافي (Containment &amp; Hardening)</h2>
+                <p>
+                  إبطال الجلسات المخترقة، تدوير المفاتيح، وتحديث قواعد الكشف
+                  لمنع إعادة الدخول.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ==================== صفحة 5: مصفوفة التهديدات ==================== -->
+      <section
+        id="threat-matrix"
+        class="page-view"
+        data-page="threat-matrix"
+        aria-labelledby="matrix-title"
+      >
+        <div class="container section-block">
+          <div class="section-head">
+            <span class="section-kicker">Threat Taxonomy</span>
+            <h1 id="matrix-title">مصفوفة أنماط التسريب والاختراق</h1>
+            <p>
+              استخدم الفلاتر لاستعراض المؤشرات الفنية وأولوية الاستجابة لكل نمط.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="تصفية التهديدات">
+            <button
+              type="button"
+              class="filter-btn is-active"
+              data-filter="all"
+            >
+              الكل
+            </button>
+            <button type="button" class="filter-btn" data-filter="credentials">
+              بيانات الاعتماد
+            </button>
+            <button type="button" class="filter-btn" data-filter="extortion">
+              الابتزاز والفدية
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="infrastructure"
+            >
+              البنية والسحابة
+            </button>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>النمط</th>
+                  <th>الفئة</th>
+                  <th>المصدر الشائع</th>
+                  <th>الإشارة المبكرة</th>
+                  <th>الأولوية</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-category="credentials">
+                  <td>Infostealer Session Theft</td>
+                  <td>بيانات الاعتماد</td>
+                  <td>سجلات البرمجيات السارقة</td>
+                  <td>ظهور جلسات نشطة أو رموز وصول مرتبطة بالنطاق</td>
+                  <td><span class="severity sev-critical">حرجة</span></td>
+                </tr>
+                <tr data-category="extortion">
+                  <td>Ransomware Data Leak</td>
+                  <td>الابتزاز والفدية</td>
+                  <td>لوحات <code>.onion</code> للمجموعات</td>
+                  <td>إعلان عدّ تنازلي أو نشر عينات من فهارس الملفات</td>
+                  <td><span class="severity sev-critical">حرجة</span></td>
+                </tr>
+                <tr data-category="infrastructure">
+                  <td>Exposed Secrets &amp; Tokens</td>
+                  <td>البنية والسحابة</td>
+                  <td>مستودعات ومخازن عامة</td>
+                  <td>
+                    تسرب مفاتيح <abbr title="Cloud Access Keys">IAM</abbr> أو
+                    ملفات ضبط البيئة
+                  </td>
+                  <td><span class="severity sev-high">مرتفعة</span></td>
+                </tr>
+                <tr data-category="credentials">
+                  <td>Targeted Combo &amp; Hash Dumps</td>
+                  <td>بيانات الاعتماد</td>
+                  <td>أرشيفات الاختراقات السابقة</td>
+                  <td>
+                    ارتفاع محاولات
+                    <abbr title="Credential Stuffing">حشو البيانات</abbr>
+                    الموزعة
+                  </td>
+                  <td><span class="severity sev-medium">متوسطة</span></td>
+                </tr>
+                <tr data-category="infrastructure">
+                  <td>Shadow IT &amp; Orphan Subdomains</td>
+                  <td>البنية والسحابة</td>
+                  <td>مسح السطح الخارجي</td>
+                  <td>نطاقات فرعية تشير إلى خدمات متوقفة أو غير مراقبة</td>
+                  <td><span class="severity sev-medium">متوسطة</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== صفحة 6: دراسات حالة ==================== -->
+      <section
+        id="case-studies"
+        class="page-view"
+        data-page="case-studies"
+        aria-labelledby="cases-title"
+      >
+        <div class="container section-block">
+          <div class="section-head">
+            <span class="section-kicker"> anonymized Briefs</span>
+            <h1 id="cases-title">سيناريوهات ودراسات حالة</h1>
+            <p>
+              أمثلة توضيحية لكيفية ربط الأدلة الخارجية بإجراءات دفاعية عملية.
+            </p>
+          </div>
+
+          <div class="cards-grid cards-2">
+            <article class="card">
+              <span class="badge">Case #01 — Identity</span>
+              <h2>رصد جلسة VPN مسربة قبل هجوم جانبي</h2>
+              <p>
+                أشارت عينة تحليلية إلى تسرب رمز جلسة من جهاز طرفي خارجي. ساعد
+                الإبطال الفوري للجلسات وتفعيل
+                <abbr title="Phishing-Resistant MFA"
+                  >المصادقة المقاومة للتصيد</abbr
+                >
+                على منع التحرك الجانبي.
+              </p>
+            </article>
+            <article class="card">
+              <span class="badge">Case #02 — Cloud</span>
+              <h2>اكتشاف نسخة احتياطية مكشوفة في أرشيف نصي</h2>
+              <p>
+                تبيّن وجود إشارات لمخطط قاعدة بيانات قديم في مستودع خارجي. تم
+                عزل الخدمة، وتدوير جميع المفاتيح، وتنفيذ مراجعة شاملة لصلاحيات
+                الوصول.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== صفحة 7: الامتثال والحوكمة ==================== -->
+      <section
+        id="compliance"
+        class="page-view"
+        data-page="compliance"
+        aria-labelledby="compliance-title"
+      >
+        <div class="container section-block">
+          <div class="section-head">
+            <span class="section-kicker">Governance &amp; Ethics</span>
+            <h1 id="compliance-title">الامتثال والحوكمة والخصوصية</h1>
+            <p>
+              نلتزم بالمعايير الدفاعية والحد الأدنى من جمع البيانات دون أي تخزين
+              تفاعلي في هذا الموقع الثابت.
+            </p>
+          </div>
+
+          <div class="cards-grid cards-3">
+            <article class="card">
+              <h3>مواءمة المعايير</h3>
+              <p>
+                تُصاغ المخرجات الاستشارية بما يخدم متطلبات
+                <abbr title="Information Security Management System"
+                  >ISO/IEC 27001</abbr
+                >
+                و<abbr title="National Institute of Standards and Technology"
+                  >NIST CSF</abbr
+                >.
+              </p>
+            </article>
+            <article class="card">
+              <h3>تقليل البيانات</h3>
+              <p>
+                لا يحتوي هذا الموقع على نماذج إدخال أو قواعد بيانات؛ يتم تبادل
+                النطاقات والمعلومات الحساسة عبر قنوات متفق عليها مسبقاً.
+              </p>
+            </article>
+            <article class="card">
+              <h3>حدود العمل القانوني</h3>
+              <p>
+                تقتصر الأنشطة على الرصد الدفاعي، التحليل الاستخباراتي،
+                والاستجابة المصرح بها خطياً من مالك الأصول.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== صفحة 8: الأسئلة الشائعة ==================== -->
+      <section
+        id="faq"
+        class="page-view"
+        data-page="faq"
+        aria-labelledby="faq-title"
+      >
+        <div class="container section-block">
+          <div class="section-head">
+            <span class="section-kicker">Knowledge Base</span>
+            <h1 id="faq-title">الأسئلة الشائعة</h1>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>
+                هل يكفي فحص البريد الإلكتروني لمعرفة إن كان موقعي مخترقاً؟
+              </summary>
+              <p>
+                لا. قد يتعرض الموقع أو البنية التحتية لاختراق عبر ثغرات الخوادم،
+                أو سلاسل الإمداد، أو مفاتيح السحابة دون أن تظهر عناوين بريد
+                الموظفين في قوائم التسريب التقليدية.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>لماذا لا يوجد نموذج فحص مباشر داخل هذه الصفحة؟</summary>
+              <p>
+                الموقع مصمم كواجهة عرض ثابتة (Static Showcase) لتجنب إرسال
+                نطاقات أو بيانات حساسة عبر نماذج ويب غير مخصصة، ويتم التنسيق
+                الرسمي مباشرة عبر البريد الإلكتروني.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>ما أول خطوة عند الاشتباه بوجود تسريب؟</summary>
+              <p>
+                توثيق المؤشرات، عزل الحسابات أو المفاتيح المشتبه بها، تفعيل
+                المصادقة القوية، ثم بدء تحقيق جنائي يحدد نطاق التأثير.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== صفحة 9: التواصل المباشر ==================== -->
+      <section
+        id="contact"
+        class="page-view"
+        data-page="contact"
+        aria-labelledby="contact-title"
+      >
+        <div class="container section-block">
+          <div class="section-head">
+            <span class="section-kicker">Direct Channel</span>
+            <h1 id="contact-title">التواصل المباشر (عرض ثابت بدون نماذج)</h1>
+            <p>
+              لبدء مراجعة استخباراتية أو طلب إحاطة فنية، راسل فريقنا مباشرة عبر
+              البريد الإلكتروني.
+            </p>
+          </div>
+
+          <div class="contact-box">
+            <div>
+              <h2>البريد الإلكتروني المعتمد</h2>
+              <p class="contact-email">
+                <a href="mailto:soc@aegisvault-sec.example"
+                  >soc@aegisvault-sec.example</a
+                >
+              </p>
+              <p class="muted">
+                يُفضّل ذكر اسم المؤسسة، النطاقات المستهدفة للفحص، ومستوى السرية
+                المطلوب في عنوان الرسالة.
+              </p>
+            </div>
+            <div class="contact-actions">
+              <button
+                type="button"
+                class="btn btn-primary"
+                data-copy-email="soc@aegisvault-sec.example"
+              >
+                نسخ البريد الإلكتروني
+              </button>
+              <a
+                class="btn btn-secondary"
+                href="mailto:soc@aegisvault-sec.example?subject=Cyber%20Exposure%20Review"
+                >فتح تطبيق البريد</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- التذييل الثابت -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>AegisVault</strong>
+          <p class="muted">
+            منصة عرض ثابتة لخدمات الأمن السيبراني ورصد التسريبات على الشبكة
+            المظلمة.
+          </p>
+        </div>
+        <div>
+          <h3>روابط سريعة</h3>
+          <ul class="footer-links">
+            <li><a href="#overview" data-nav="overview">الرئيسية</a></li>
+            <li>
+              <a href="#darkweb-intel" data-nav="darkweb-intel"
+                >رصد الشبكة المظلمة</a
+              >
+            </li>
+            <li><a href="#services" data-nav="services">الخدمات</a></li>
+            <li>
+              <a href="#threat-matrix" data-nav="threat-matrix"
+                >مصفوفة التهديدات</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3>التواصل</h3>
+          <p>
+            <a href="mailto:soc@aegisvault-sec.example"
+              >soc@aegisvault-sec.example</a
+            >
+          </p>
+          <p class="muted">Static Showcase • No Forms • No Backend</p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <small
+          >© <span data-year>2026</span> AegisVault Cyber Defense. جميع الحقوق
+          محفوظة.</small
+        >
+      </div>
+    </footer>
+
+    <script src="./assets/js/app.js" defer></script>
+  </body>
+</html>
